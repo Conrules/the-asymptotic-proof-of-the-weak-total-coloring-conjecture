@@ -1,0 +1,6 @@
+name = "weak-total-coloring"
+version = "0.1.0"
+defaultTargets = ["WeakTotalColoring"]
+
+[[lean_lib]]
+name = "WeakTotalColoring"

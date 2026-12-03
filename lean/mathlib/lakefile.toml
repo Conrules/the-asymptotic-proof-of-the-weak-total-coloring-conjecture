@@ -1,0 +1,20 @@
+name = "weak-total-coloring-mathlib"
+version = "0.1.0"
+defaultTargets = ["WeakTotalColoringMathlib"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"
+
+[[require]]
+name = "weak-total-coloring"
+path = ".."
+
+[[require]]
+name = "Formalization"
+git = "https://github.com/sneed-and-feed/lean-theorems-2.git"
+rev = "4802ac1ed552f6e688375205e795681465133826"
+
+[[lean_lib]]
+name = "WeakTotalColoringMathlib"
